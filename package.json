@@ -1,0 +1,11 @@
+{
+  "name": "remotion-studio-pro",
+  "version": "1.0.0",
+  "dependencies": {
+    "remotion": "latest",
+    "@remotion/cli": "latest",
+    @remotion/media": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}
